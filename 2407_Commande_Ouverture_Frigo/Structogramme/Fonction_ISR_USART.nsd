@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root text="&#34;Fonction __ISR(_UART_1_VECTOR, ipl7AUTO) _IntHandlerDrvUsartInstance0&#34;,&#34;Projet: 2407 Commande Ouverture Frigo RFID&#34;,&#34;Description: Interrupt instance to manage UART communication to RFIDB1 Chilli&#34;,&#34;&#34;,&#34;Entrée:&#34;,&#34;void&#34;,&#34;&#34;,&#34;Sortie:&#34;,&#34;Void&#34;,&#34;&#34;,&#34;Structure:&#34;,&#34;Appelle de la structure TAG_INFO avec Tag_Info&#34;,&#34;Appelle de la structure S_Fifo avec un pointeur RX_fifoDescriptor&#34;,&#34;Appelle de la structure S_Fifo avec un pointeur TX_fifoDescriptor&#34;,&#34;la structure USART_ERROR avec usartStatus&#34;,&#34;Appelle de la structure RFIDB1_StatusT avec status&#34;,&#34;&#34;,&#34;TX_size 1 byte, primitif&#34;,&#34;TX_BufferFull 1 byte, primitif&#34;,&#34;dataFifo 1 byte, primitif&#34;,&#34;&#34;,&#34;&#34;,&#34;Diego Savary&#34;,&#34;14.06.2026&#34;" comment="&#34;&#34;" color="ffffff" type="program" style="nice">
+	<children>
+		<instruction text="&#34;Indication de ou les pointeurs RX_fifoDescriptor et TX_fifoDescriptor doivent pointer&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+		<alternative text="&#34;(Le status du GET est en Erreur)&#34;" comment="&#34;&#34;" color="ffff80">
+			<qTrue>
+				<instruction text="&#34;le Status du CLear est à erreur&#34;" comment="&#34;&#34;" color="ff8000" rotated="0"></instruction>
+			</qTrue>
+			<qFalse>
+				<instruction text="&#34;&#34;" comment="&#34;&#34;" color="ffffff" rotated="0"></instruction>
+			</qFalse>
+		</alternative>
+		<alternative text="&#34;(Le status du GET est en en reception)&#34;" comment="&#34;&#34;" color="ffff80">
+			<qTrue>
+				<instruction text="&#34;regarde si il y a une erreure de overrun ou de parité&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+				<alternative text="&#34;(usartStatus)&#34;" comment="&#34;&#34;" color="ffff80">
+					<qTrue>
+						<alternative text="&#34;(usartStatus et qu'il y a une erreure d'overrun)&#34;" comment="&#34;&#34;" color="ffff80">
+							<qTrue>
+								<instruction text="&#34;Clear l'erreur&#34;" comment="&#34;&#34;" color="ff8000" rotated="0"></instruction>
+								<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+							</qTrue>
+							<qFalse>
+								<instruction text="&#34;&#34;" comment="&#34;&#34;" color="ffffff" rotated="0"></instruction>
+							</qFalse>
+						</alternative>
+					</qTrue>
+					<qFalse>
+						<instruction text="&#34;initialisation de deux variables de 1 byte primitif : i et Status&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+						<while text="&#34;tant que (qu'il y des data dans le buffer)&#34;" comment="&#34;&#34;" color="8080ff">
+							<qWhile>
+								<alternative text="&#34;(si il y des data dans le buffer)&#34;" comment="&#34;&#34;" color="ffff80">
+									<qTrue>
+										<while text="&#34;tant que (i est inferieure à 12)&#34;" comment="&#34;&#34;" color="8080ff">
+											<qWhile>
+												<alternative text="&#34;(si il y des data dans le buffer)&#34;" comment="&#34;&#34;" color="ffff80">
+													<qTrue>
+														<instruction text="&#34;reception des donné du buffer dans le tableau testTab&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+														<instruction text="&#34;envoi l'octet recue dans la librairie des fabricant pour eviter d'arreter l'envoie si on recois 0x03&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+														<instruction text="&#34;incrementation de i&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+													</qTrue>
+													<qFalse>
+														<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+													</qFalse>
+												</alternative>
+											</qWhile>
+										</while>
+									</qTrue>
+									<qFalse>
+										<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+									</qFalse>
+								</alternative>
+							</qWhile>
+						</while>
+						<instruction text="&#34;mise du des case 8 à 11 du testTab dans une variable 32bits completeUID&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+						<instruction text="&#34;Mise de New_UID à true&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+						<instruction text="&#34;Clear le flag d'interruption quand le buffer est vide&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+					</qFalse>
+				</alternative>
+			</qTrue>
+			<qFalse>
+				<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+			</qFalse>
+		</alternative>
+		<alternative text="&#34;(Le status du GET est en en transmission)&#34;" comment="&#34;&#34;" color="ffff80">
+			<qTrue>
+				<instruction text="&#34;va chercher la taille de la transmission&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+				<instruction text="&#34;regarde si le buffer est remplie&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+				<while text="&#34;tant que (la taille est à 1 et que le buffer est vide)&#34;" comment="&#34;&#34;" color="8080ff">
+					<qWhile>
+						<instruction text="&#34;chercher la data dans la FIFO&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+						<instruction text="&#34;envoyer cette data&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+						<instruction text="&#34;va chercher la taille de la transmission&#34;" comment="" color="c0c0c0" rotated="0"></instruction>
+						<instruction text="&#34;regarde si le buffer est remplie&#34;" comment="" color="c0c0c0" rotated="0"></instruction>
+					</qWhile>
+				</while>
+				<instruction text="&#34;Disable l'interrupt pour pas lâppeler en continue&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+				<instruction text="&#34;Clear le flag d'interruption&#34;" comment="&#34;&#34;" color="c0c0c0" rotated="0"></instruction>
+			</qTrue>
+			<qFalse>
+				<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+			</qFalse>
+		</alternative>
+	</children>
+</root>

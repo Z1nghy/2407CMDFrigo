@@ -1,0 +1,1001 @@
+40096 1781368376869 XXXX 1781368376869, Thread 40096: XXXX 1781368376869, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368376966 XXXX 1781368376966, Thread 40096: XXXX 1781368376966, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368376968 XXXX 1781368376968, Thread 40096: XXXX 1781368376968, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377066 XXXX 1781368377066, Thread 40096: XXXX 1781368377066, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377069 XXXX 1781368377069, Thread 40096: XXXX 1781368377069, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377166 XXXX 1781368377166, Thread 40096: XXXX 1781368377166, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377167 XXXX 1781368377167, Thread 40096: XXXX 1781368377167, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377267 XXXX 1781368377267, Thread 40096: XXXX 1781368377267, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377269 XXXX 1781368377269, Thread 40096: XXXX 1781368377269, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377368 XXXX 1781368377368, Thread 40096: XXXX 1781368377368, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377370 XXXX 1781368377370, Thread 40096: XXXX 1781368377370, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377468 XXXX 1781368377468, Thread 40096: XXXX 1781368377468, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377471 XXXX 1781368377470, Thread 40096: XXXX 1781368377470, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377568 XXXX 1781368377568, Thread 40096: XXXX 1781368377568, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377571 XXXX 1781368377570, Thread 40096: XXXX 1781368377570, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377668 XXXX 1781368377668, Thread 40096: XXXX 1781368377668, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377670 XXXX 1781368377670, Thread 40096: XXXX 1781368377670, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377768 XXXX 1781368377768, Thread 40096: XXXX 1781368377768, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377770 XXXX 1781368377770, Thread 40096: XXXX 1781368377770, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377869 XXXX 1781368377869, Thread 40096: XXXX 1781368377869, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377871 XXXX 1781368377871, Thread 40096: XXXX 1781368377871, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368377969 XXXX 1781368377969, Thread 40096: XXXX 1781368377969, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368377971 XXXX 1781368377971, Thread 40096: XXXX 1781368377971, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378069 XXXX 1781368378069, Thread 40096: XXXX 1781368378069, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378072 XXXX 1781368378072, Thread 40096: XXXX 1781368378072, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378169 XXXX 1781368378169, Thread 40096: XXXX 1781368378169, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378170 XXXX 1781368378170, Thread 40096: XXXX 1781368378170, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378269 XXXX 1781368378269, Thread 40096: XXXX 1781368378269, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378272 XXXX 1781368378272, Thread 40096: XXXX 1781368378271, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378369 XXXX 1781368378369, Thread 40096: XXXX 1781368378369, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378371 XXXX 1781368378371, Thread 40096: XXXX 1781368378371, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378469 XXXX 1781368378469, Thread 40096: XXXX 1781368378469, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378470 XXXX 1781368378470, Thread 40096: XXXX 1781368378470, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378570 XXXX 1781368378570, Thread 40096: XXXX 1781368378570, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378572 XXXX 1781368378572, Thread 40096: XXXX 1781368378572, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378671 XXXX 1781368378671, Thread 40096: XXXX 1781368378671, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378673 XXXX 1781368378673, Thread 40096: XXXX 1781368378673, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378771 XXXX 1781368378771, Thread 40096: XXXX 1781368378771, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378773 XXXX 1781368378773, Thread 40096: XXXX 1781368378773, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378871 XXXX 1781368378871, Thread 40096: XXXX 1781368378871, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378873 XXXX 1781368378873, Thread 40096: XXXX 1781368378873, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368378971 XXXX 1781368378971, Thread 40096: XXXX 1781368378971, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368378973 XXXX 1781368378973, Thread 40096: XXXX 1781368378973, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379071 XXXX 1781368379071, Thread 40096: XXXX 1781368379071, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379073 XXXX 1781368379073, Thread 40096: XXXX 1781368379073, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379171 XXXX 1781368379171, Thread 40096: XXXX 1781368379171, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379173 XXXX 1781368379173, Thread 40096: XXXX 1781368379173, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379272 XXXX 1781368379272, Thread 40096: XXXX 1781368379272, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379274 XXXX 1781368379274, Thread 40096: XXXX 1781368379274, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379372 XXXX 1781368379372, Thread 40096: XXXX 1781368379372, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379374 XXXX 1781368379374, Thread 40096: XXXX 1781368379374, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379472 XXXX 1781368379472, Thread 40096: XXXX 1781368379472, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379474 XXXX 1781368379474, Thread 40096: XXXX 1781368379474, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379572 XXXX 1781368379572, Thread 40096: XXXX 1781368379572, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379574 XXXX 1781368379574, Thread 40096: XXXX 1781368379574, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379672 XXXX 1781368379672, Thread 40096: XXXX 1781368379672, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379674 XXXX 1781368379674, Thread 40096: XXXX 1781368379674, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379773 XXXX 1781368379773, Thread 40096: XXXX 1781368379773, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379775 XXXX 1781368379775, Thread 40096: XXXX 1781368379775, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379874 XXXX 1781368379874, Thread 40096: XXXX 1781368379874, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379876 XXXX 1781368379876, Thread 40096: XXXX 1781368379876, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368379975 XXXX 1781368379975, Thread 40096: XXXX 1781368379975, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368379977 XXXX 1781368379977, Thread 40096: XXXX 1781368379977, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380075 XXXX 1781368380075, Thread 40096: XXXX 1781368380075, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380077 XXXX 1781368380077, Thread 40096: XXXX 1781368380077, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380175 XXXX 1781368380175, Thread 40096: XXXX 1781368380175, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380177 XXXX 1781368380177, Thread 40096: XXXX 1781368380177, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380275 XXXX 1781368380275, Thread 40096: XXXX 1781368380275, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380277 XXXX 1781368380277, Thread 40096: XXXX 1781368380277, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380375 XXXX 1781368380375, Thread 40096: XXXX 1781368380375, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380377 XXXX 1781368380377, Thread 40096: XXXX 1781368380377, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380476 XXXX 1781368380476, Thread 40096: XXXX 1781368380476, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380478 XXXX 1781368380478, Thread 40096: XXXX 1781368380478, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380576 XXXX 1781368380576, Thread 40096: XXXX 1781368380576, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380579 XXXX 1781368380579, Thread 40096: XXXX 1781368380579, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380676 XXXX 1781368380676, Thread 40096: XXXX 1781368380676, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380678 XXXX 1781368380678, Thread 40096: XXXX 1781368380678, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380777 XXXX 1781368380777, Thread 40096: XXXX 1781368380777, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380780 XXXX 1781368380779, Thread 40096: XXXX 1781368380779, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380877 XXXX 1781368380877, Thread 40096: XXXX 1781368380877, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380879 XXXX 1781368380879, Thread 40096: XXXX 1781368380879, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368380977 XXXX 1781368380977, Thread 40096: XXXX 1781368380977, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368380980 XXXX 1781368380980, Thread 40096: XXXX 1781368380980, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381077 XXXX 1781368381077, Thread 40096: XXXX 1781368381077, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381079 XXXX 1781368381079, Thread 40096: XXXX 1781368381079, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381177 XXXX 1781368381177, Thread 40096: XXXX 1781368381177, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381179 XXXX 1781368381179, Thread 40096: XXXX 1781368381179, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381277 XXXX 1781368381277, Thread 40096: XXXX 1781368381277, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381280 XXXX 1781368381280, Thread 40096: XXXX 1781368381280, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381377 XXXX 1781368381377, Thread 40096: XXXX 1781368381377, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381380 XXXX 1781368381380, Thread 40096: XXXX 1781368381380, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381477 XXXX 1781368381477, Thread 40096: XXXX 1781368381477, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381480 XXXX 1781368381480, Thread 40096: XXXX 1781368381480, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381577 XXXX 1781368381577, Thread 40096: XXXX 1781368381577, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381579 XXXX 1781368381579, Thread 40096: XXXX 1781368381579, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381677 XXXX 1781368381677, Thread 40096: XXXX 1781368381677, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381679 XXXX 1781368381679, Thread 40096: XXXX 1781368381679, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381777 XXXX 1781368381777, Thread 40096: XXXX 1781368381777, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381780 XXXX 1781368381780, Thread 40096: XXXX 1781368381780, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381877 XXXX 1781368381877, Thread 40096: XXXX 1781368381877, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381880 XXXX 1781368381880, Thread 40096: XXXX 1781368381880, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368381977 XXXX 1781368381977, Thread 40096: XXXX 1781368381977, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368381979 XXXX 1781368381979, Thread 40096: XXXX 1781368381979, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382077 XXXX 1781368382077, Thread 40096: XXXX 1781368382077, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382080 XXXX 1781368382080, Thread 40096: XXXX 1781368382079, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382178 XXXX 1781368382178, Thread 40096: XXXX 1781368382178, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382180 XXXX 1781368382180, Thread 40096: XXXX 1781368382180, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382278 XXXX 1781368382278, Thread 40096: XXXX 1781368382278, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382281 XXXX 1781368382281, Thread 40096: XXXX 1781368382281, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382378 XXXX 1781368382378, Thread 40096: XXXX 1781368382378, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382381 XXXX 1781368382381, Thread 40096: XXXX 1781368382381, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382478 XXXX 1781368382478, Thread 40096: XXXX 1781368382478, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382481 XXXX 1781368382481, Thread 40096: XXXX 1781368382480, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382578 XXXX 1781368382578, Thread 40096: XXXX 1781368382578, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382580 XXXX 1781368382580, Thread 40096: XXXX 1781368382580, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382679 XXXX 1781368382679, Thread 40096: XXXX 1781368382679, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382681 XXXX 1781368382681, Thread 40096: XXXX 1781368382681, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382780 XXXX 1781368382780, Thread 40096: XXXX 1781368382780, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382783 XXXX 1781368382783, Thread 40096: XXXX 1781368382783, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382880 XXXX 1781368382880, Thread 40096: XXXX 1781368382880, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382883 XXXX 1781368382883, Thread 40096: XXXX 1781368382883, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368382980 XXXX 1781368382980, Thread 40096: XXXX 1781368382980, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368382982 XXXX 1781368382982, Thread 40096: XXXX 1781368382982, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383081 XXXX 1781368383081, Thread 40096: XXXX 1781368383081, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383084 XXXX 1781368383084, Thread 40096: XXXX 1781368383084, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383181 XXXX 1781368383181, Thread 40096: XXXX 1781368383181, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383184 XXXX 1781368383184, Thread 40096: XXXX 1781368383184, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383281 XXXX 1781368383281, Thread 40096: XXXX 1781368383281, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383284 XXXX 1781368383284, Thread 40096: XXXX 1781368383284, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383381 XXXX 1781368383381, Thread 40096: XXXX 1781368383381, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383384 XXXX 1781368383384, Thread 40096: XXXX 1781368383384, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383481 XXXX 1781368383481, Thread 40096: XXXX 1781368383481, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383484 XXXX 1781368383484, Thread 40096: XXXX 1781368383484, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383581 XXXX 1781368383581, Thread 40096: XXXX 1781368383581, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383584 XXXX 1781368383584, Thread 40096: XXXX 1781368383584, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383681 XXXX 1781368383681, Thread 40096: XXXX 1781368383681, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383684 XXXX 1781368383684, Thread 40096: XXXX 1781368383684, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383781 XXXX 1781368383781, Thread 40096: XXXX 1781368383781, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383784 XXXX 1781368383784, Thread 40096: XXXX 1781368383784, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383881 XXXX 1781368383881, Thread 40096: XXXX 1781368383881, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383883 XXXX 1781368383883, Thread 40096: XXXX 1781368383883, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368383982 XXXX 1781368383982, Thread 40096: XXXX 1781368383982, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368383984 XXXX 1781368383984, Thread 40096: XXXX 1781368383984, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384082 XXXX 1781368384082, Thread 40096: XXXX 1781368384082, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384084 XXXX 1781368384084, Thread 40096: XXXX 1781368384084, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384183 XXXX 1781368384183, Thread 40096: XXXX 1781368384183, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384185 XXXX 1781368384185, Thread 40096: XXXX 1781368384185, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384284 XXXX 1781368384284, Thread 40096: XXXX 1781368384284, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384285 XXXX 1781368384285, Thread 40096: XXXX 1781368384285, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384385 XXXX 1781368384385, Thread 40096: XXXX 1781368384385, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384388 XXXX 1781368384388, Thread 40096: XXXX 1781368384387, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384486 XXXX 1781368384486, Thread 40096: XXXX 1781368384486, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384489 XXXX 1781368384489, Thread 40096: XXXX 1781368384489, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384586 XXXX 1781368384586, Thread 40096: XXXX 1781368384586, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384589 XXXX 1781368384589, Thread 40096: XXXX 1781368384589, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384686 XXXX 1781368384686, Thread 40096: XXXX 1781368384686, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384688 XXXX 1781368384688, Thread 40096: XXXX 1781368384688, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384786 XXXX 1781368384786, Thread 40096: XXXX 1781368384786, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384789 XXXX 1781368384789, Thread 40096: XXXX 1781368384789, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384887 XXXX 1781368384887, Thread 40096: XXXX 1781368384887, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384889 XXXX 1781368384889, Thread 40096: XXXX 1781368384889, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368384988 XXXX 1781368384988, Thread 40096: XXXX 1781368384988, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368384991 XXXX 1781368384991, Thread 40096: XXXX 1781368384991, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385088 XXXX 1781368385088, Thread 40096: XXXX 1781368385088, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385090 XXXX 1781368385090, Thread 40096: XXXX 1781368385090, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385188 XXXX 1781368385188, Thread 40096: XXXX 1781368385188, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385191 XXXX 1781368385191, Thread 40096: XXXX 1781368385191, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385288 XXXX 1781368385288, Thread 40096: XXXX 1781368385288, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385290 XXXX 1781368385290, Thread 40096: XXXX 1781368385290, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385388 XXXX 1781368385388, Thread 40096: XXXX 1781368385388, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385391 XXXX 1781368385391, Thread 40096: XXXX 1781368385391, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385488 XXXX 1781368385488, Thread 40096: XXXX 1781368385488, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385490 XXXX 1781368385490, Thread 40096: XXXX 1781368385490, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385588 XXXX 1781368385588, Thread 40096: XXXX 1781368385588, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385591 XXXX 1781368385591, Thread 40096: XXXX 1781368385591, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385688 XXXX 1781368385688, Thread 40096: XXXX 1781368385688, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385690 XXXX 1781368385690, Thread 40096: XXXX 1781368385690, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385788 XXXX 1781368385788, Thread 40096: XXXX 1781368385788, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385791 XXXX 1781368385791, Thread 40096: XXXX 1781368385791, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385889 XXXX 1781368385889, Thread 40096: XXXX 1781368385889, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385891 XXXX 1781368385891, Thread 40096: XXXX 1781368385890, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368385989 XXXX 1781368385989, Thread 40096: XXXX 1781368385989, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368385992 XXXX 1781368385992, Thread 40096: XXXX 1781368385992, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386091 XXXX 1781368386091, Thread 40096: XXXX 1781368386091, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386094 XXXX 1781368386094, Thread 40096: XXXX 1781368386094, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386192 XXXX 1781368386192, Thread 40096: XXXX 1781368386192, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386195 XXXX 1781368386194, Thread 40096: XXXX 1781368386194, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386293 XXXX 1781368386293, Thread 40096: XXXX 1781368386293, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386296 XXXX 1781368386296, Thread 40096: XXXX 1781368386296, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386393 XXXX 1781368386393, Thread 40096: XXXX 1781368386393, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386396 XXXX 1781368386396, Thread 40096: XXXX 1781368386396, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386493 XXXX 1781368386493, Thread 40096: XXXX 1781368386493, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386496 XXXX 1781368386496, Thread 40096: XXXX 1781368386496, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386593 XXXX 1781368386593, Thread 40096: XXXX 1781368386593, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386596 XXXX 1781368386596, Thread 40096: XXXX 1781368386596, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386693 XXXX 1781368386693, Thread 40096: XXXX 1781368386693, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386695 XXXX 1781368386695, Thread 40096: XXXX 1781368386695, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386793 XXXX 1781368386793, Thread 40096: XXXX 1781368386793, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386796 XXXX 1781368386796, Thread 40096: XXXX 1781368386796, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386893 XXXX 1781368386893, Thread 40096: XXXX 1781368386893, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386895 XXXX 1781368386895, Thread 40096: XXXX 1781368386895, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368386994 XXXX 1781368386994, Thread 40096: XXXX 1781368386994, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368386997 XXXX 1781368386997, Thread 40096: XXXX 1781368386997, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387094 XXXX 1781368387094, Thread 40096: XXXX 1781368387094, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387097 XXXX 1781368387097, Thread 40096: XXXX 1781368387097, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387195 XXXX 1781368387195, Thread 40096: XXXX 1781368387195, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387198 XXXX 1781368387198, Thread 40096: XXXX 1781368387198, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387296 XXXX 1781368387296, Thread 40096: XXXX 1781368387296, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387297 XXXX 1781368387297, Thread 40096: XXXX 1781368387297, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387396 XXXX 1781368387396, Thread 40096: XXXX 1781368387396, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387397 XXXX 1781368387397, Thread 40096: XXXX 1781368387397, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387496 XXXX 1781368387496, Thread 40096: XXXX 1781368387496, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387499 XXXX 1781368387499, Thread 40096: XXXX 1781368387499, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387596 XXXX 1781368387596, Thread 40096: XXXX 1781368387596, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387599 XXXX 1781368387599, Thread 40096: XXXX 1781368387599, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387696 XXXX 1781368387696, Thread 40096: XXXX 1781368387696, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387697 XXXX 1781368387697, Thread 40096: XXXX 1781368387697, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387797 XXXX 1781368387797, Thread 40096: XXXX 1781368387797, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387798 XXXX 1781368387798, Thread 40096: XXXX 1781368387798, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387897 XXXX 1781368387897, Thread 40096: XXXX 1781368387897, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368387900 XXXX 1781368387900, Thread 40096: XXXX 1781368387900, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368387997 XXXX 1781368387997, Thread 40096: XXXX 1781368387997, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388000 XXXX 1781368388000, Thread 40096: XXXX 1781368388000, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388097 XXXX 1781368388097, Thread 40096: XXXX 1781368388097, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388100 XXXX 1781368388100, Thread 40096: XXXX 1781368388100, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388198 XXXX 1781368388198, Thread 40096: XXXX 1781368388198, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388201 XXXX 1781368388201, Thread 40096: XXXX 1781368388201, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388298 XXXX 1781368388298, Thread 40096: XXXX 1781368388298, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388299 XXXX 1781368388299, Thread 40096: XXXX 1781368388299, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388398 XXXX 1781368388398, Thread 40096: XXXX 1781368388398, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388401 XXXX 1781368388401, Thread 40096: XXXX 1781368388401, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388499 XXXX 1781368388499, Thread 40096: XXXX 1781368388499, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388502 XXXX 1781368388502, Thread 40096: XXXX 1781368388502, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388599 XXXX 1781368388599, Thread 40096: XXXX 1781368388599, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388602 XXXX 1781368388602, Thread 40096: XXXX 1781368388602, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388699 XXXX 1781368388699, Thread 40096: XXXX 1781368388699, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388702 XXXX 1781368388702, Thread 40096: XXXX 1781368388701, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388799 XXXX 1781368388799, Thread 40096: XXXX 1781368388799, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388802 XXXX 1781368388802, Thread 40096: XXXX 1781368388802, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388899 XXXX 1781368388899, Thread 40096: XXXX 1781368388899, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368388902 XXXX 1781368388902, Thread 40096: XXXX 1781368388902, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368388999 XXXX 1781368388999, Thread 40096: XXXX 1781368388999, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389002 XXXX 1781368389002, Thread 40096: XXXX 1781368389002, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389100 XXXX 1781368389100, Thread 40096: XXXX 1781368389100, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389103 XXXX 1781368389103, Thread 40096: XXXX 1781368389103, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389200 XXXX 1781368389200, Thread 40096: XXXX 1781368389200, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389203 XXXX 1781368389203, Thread 40096: XXXX 1781368389203, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389300 XXXX 1781368389300, Thread 40096: XXXX 1781368389300, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389303 XXXX 1781368389303, Thread 40096: XXXX 1781368389303, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389401 XXXX 1781368389401, Thread 40096: XXXX 1781368389401, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389404 XXXX 1781368389404, Thread 40096: XXXX 1781368389404, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389501 XXXX 1781368389501, Thread 40096: XXXX 1781368389501, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389504 XXXX 1781368389504, Thread 40096: XXXX 1781368389504, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389601 XXXX 1781368389601, Thread 40096: XXXX 1781368389601, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389604 XXXX 1781368389604, Thread 40096: XXXX 1781368389604, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389701 XXXX 1781368389701, Thread 40096: XXXX 1781368389701, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389704 XXXX 1781368389704, Thread 40096: XXXX 1781368389704, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389802 XXXX 1781368389802, Thread 40096: XXXX 1781368389802, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389805 XXXX 1781368389805, Thread 40096: XXXX 1781368389805, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368389902 XXXX 1781368389902, Thread 40096: XXXX 1781368389902, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368389905 XXXX 1781368389905, Thread 40096: XXXX 1781368389905, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390002 XXXX 1781368390002, Thread 40096: XXXX 1781368390002, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390005 XXXX 1781368390005, Thread 40096: XXXX 1781368390005, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390102 XXXX 1781368390102, Thread 40096: XXXX 1781368390102, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390105 XXXX 1781368390105, Thread 40096: XXXX 1781368390105, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390202 XXXX 1781368390202, Thread 40096: XXXX 1781368390202, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390205 XXXX 1781368390205, Thread 40096: XXXX 1781368390205, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390303 XXXX 1781368390303, Thread 40096: XXXX 1781368390303, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390307 XXXX 1781368390307, Thread 40096: XXXX 1781368390307, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390404 XXXX 1781368390404, Thread 40096: XXXX 1781368390404, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390407 XXXX 1781368390407, Thread 40096: XXXX 1781368390407, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390504 XXXX 1781368390504, Thread 40096: XXXX 1781368390504, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390506 XXXX 1781368390506, Thread 40096: XXXX 1781368390506, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390605 XXXX 1781368390605, Thread 40096: XXXX 1781368390605, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390608 XXXX 1781368390608, Thread 40096: XXXX 1781368390608, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390705 XXXX 1781368390705, Thread 40096: XXXX 1781368390705, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390708 XXXX 1781368390708, Thread 40096: XXXX 1781368390708, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390805 XXXX 1781368390805, Thread 40096: XXXX 1781368390805, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390808 XXXX 1781368390808, Thread 40096: XXXX 1781368390808, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368390905 XXXX 1781368390905, Thread 40096: XXXX 1781368390905, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368390908 XXXX 1781368390908, Thread 40096: XXXX 1781368390908, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391005 XXXX 1781368391005, Thread 40096: XXXX 1781368391005, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391008 XXXX 1781368391008, Thread 40096: XXXX 1781368391008, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391105 XXXX 1781368391105, Thread 40096: XXXX 1781368391105, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391108 XXXX 1781368391108, Thread 40096: XXXX 1781368391108, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391205 XXXX 1781368391205, Thread 40096: XXXX 1781368391205, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391208 XXXX 1781368391208, Thread 40096: XXXX 1781368391208, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391305 XXXX 1781368391305, Thread 40096: XXXX 1781368391305, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391308 XXXX 1781368391308, Thread 40096: XXXX 1781368391308, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391406 XXXX 1781368391406, Thread 40096: XXXX 1781368391406, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391409 XXXX 1781368391409, Thread 40096: XXXX 1781368391409, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391506 XXXX 1781368391506, Thread 40096: XXXX 1781368391506, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391509 XXXX 1781368391509, Thread 40096: XXXX 1781368391509, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391608 XXXX 1781368391608, Thread 40096: XXXX 1781368391608, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391611 XXXX 1781368391611, Thread 40096: XXXX 1781368391611, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391708 XXXX 1781368391708, Thread 40096: XXXX 1781368391708, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391711 XXXX 1781368391711, Thread 40096: XXXX 1781368391710, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391808 XXXX 1781368391808, Thread 40096: XXXX 1781368391808, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391811 XXXX 1781368391811, Thread 40096: XXXX 1781368391811, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368391908 XXXX 1781368391908, Thread 40096: XXXX 1781368391908, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368391910 XXXX 1781368391910, Thread 40096: XXXX 1781368391910, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392010 XXXX 1781368392010, Thread 40096: XXXX 1781368392010, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392012 XXXX 1781368392012, Thread 40096: XXXX 1781368392012, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392110 XXXX 1781368392110, Thread 40096: XXXX 1781368392110, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392113 XXXX 1781368392113, Thread 40096: XXXX 1781368392113, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392210 XXXX 1781368392210, Thread 40096: XXXX 1781368392210, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392213 XXXX 1781368392213, Thread 40096: XXXX 1781368392213, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392310 XXXX 1781368392310, Thread 40096: XXXX 1781368392310, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392313 XXXX 1781368392313, Thread 40096: XXXX 1781368392313, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392410 XXXX 1781368392410, Thread 40096: XXXX 1781368392410, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392413 XXXX 1781368392413, Thread 40096: XXXX 1781368392413, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392510 XXXX 1781368392510, Thread 40096: XXXX 1781368392510, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392513 XXXX 1781368392513, Thread 40096: XXXX 1781368392513, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392610 XXXX 1781368392610, Thread 40096: XXXX 1781368392610, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392613 XXXX 1781368392613, Thread 40096: XXXX 1781368392613, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392710 XXXX 1781368392710, Thread 40096: XXXX 1781368392710, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392713 XXXX 1781368392713, Thread 40096: XXXX 1781368392713, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392810 XXXX 1781368392810, Thread 40096: XXXX 1781368392810, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392813 XXXX 1781368392813, Thread 40096: XXXX 1781368392813, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368392910 XXXX 1781368392910, Thread 40096: XXXX 1781368392910, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368392913 XXXX 1781368392913, Thread 40096: XXXX 1781368392913, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393010 XXXX 1781368393010, Thread 40096: XXXX 1781368393010, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393013 XXXX 1781368393013, Thread 40096: XXXX 1781368393013, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393110 XXXX 1781368393110, Thread 40096: XXXX 1781368393110, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393113 XXXX 1781368393113, Thread 40096: XXXX 1781368393113, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393210 XXXX 1781368393210, Thread 40096: XXXX 1781368393210, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393213 XXXX 1781368393213, Thread 40096: XXXX 1781368393213, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393310 XXXX 1781368393310, Thread 40096: XXXX 1781368393310, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393313 XXXX 1781368393313, Thread 40096: XXXX 1781368393313, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393410 XXXX 1781368393410, Thread 40096: XXXX 1781368393410, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393413 XXXX 1781368393413, Thread 40096: XXXX 1781368393413, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393510 XXXX 1781368393510, Thread 40096: XXXX 1781368393510, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393513 XXXX 1781368393513, Thread 40096: XXXX 1781368393513, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393610 XXXX 1781368393610, Thread 40096: XXXX 1781368393610, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393613 XXXX 1781368393613, Thread 40096: XXXX 1781368393613, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393710 XXXX 1781368393710, Thread 40096: XXXX 1781368393710, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393713 XXXX 1781368393713, Thread 40096: XXXX 1781368393713, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393810 XXXX 1781368393810, Thread 40096: XXXX 1781368393810, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393813 XXXX 1781368393813, Thread 40096: XXXX 1781368393813, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368393910 XXXX 1781368393910, Thread 40096: XXXX 1781368393910, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368393913 XXXX 1781368393913, Thread 40096: XXXX 1781368393913, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394010 XXXX 1781368394010, Thread 40096: XXXX 1781368394010, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394013 XXXX 1781368394013, Thread 40096: XXXX 1781368394013, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394110 XXXX 1781368394110, Thread 40096: XXXX 1781368394110, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394113 XXXX 1781368394113, Thread 40096: XXXX 1781368394113, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394210 XXXX 1781368394210, Thread 40096: XXXX 1781368394210, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394213 XXXX 1781368394213, Thread 40096: XXXX 1781368394213, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394310 XXXX 1781368394310, Thread 40096: XXXX 1781368394310, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394313 XXXX 1781368394313, Thread 40096: XXXX 1781368394313, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394410 XXXX 1781368394410, Thread 40096: XXXX 1781368394410, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394413 XXXX 1781368394413, Thread 40096: XXXX 1781368394413, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394510 XXXX 1781368394510, Thread 40096: XXXX 1781368394510, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394513 XXXX 1781368394513, Thread 40096: XXXX 1781368394513, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394610 XXXX 1781368394610, Thread 40096: XXXX 1781368394610, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394613 XXXX 1781368394613, Thread 40096: XXXX 1781368394613, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394710 XXXX 1781368394710, Thread 40096: XXXX 1781368394710, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394713 XXXX 1781368394713, Thread 40096: XXXX 1781368394713, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394810 XXXX 1781368394810, Thread 40096: XXXX 1781368394810, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394813 XXXX 1781368394813, Thread 40096: XXXX 1781368394813, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368394910 XXXX 1781368394910, Thread 40096: XXXX 1781368394910, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368394913 XXXX 1781368394913, Thread 40096: XXXX 1781368394913, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395010 XXXX 1781368395010, Thread 40096: XXXX 1781368395010, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395013 XXXX 1781368395013, Thread 40096: XXXX 1781368395013, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395110 XXXX 1781368395110, Thread 40096: XXXX 1781368395110, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395113 XXXX 1781368395113, Thread 40096: XXXX 1781368395113, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395210 XXXX 1781368395210, Thread 40096: XXXX 1781368395210, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395213 XXXX 1781368395213, Thread 40096: XXXX 1781368395213, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395310 XXXX 1781368395310, Thread 40096: XXXX 1781368395310, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395313 XXXX 1781368395313, Thread 40096: XXXX 1781368395313, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395411 XXXX 1781368395411, Thread 40096: XXXX 1781368395411, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395414 XXXX 1781368395414, Thread 40096: XXXX 1781368395414, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395511 XXXX 1781368395511, Thread 40096: XXXX 1781368395511, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395513 XXXX 1781368395513, Thread 40096: XXXX 1781368395513, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395612 XXXX 1781368395612, Thread 40096: XXXX 1781368395612, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395615 XXXX 1781368395615, Thread 40096: XXXX 1781368395615, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395713 XXXX 1781368395713, Thread 40096: XXXX 1781368395713, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395715 XXXX 1781368395715, Thread 40096: XXXX 1781368395715, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395813 XXXX 1781368395813, Thread 40096: XXXX 1781368395813, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395816 XXXX 1781368395816, Thread 40096: XXXX 1781368395816, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368395913 XXXX 1781368395913, Thread 40096: XXXX 1781368395913, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368395915 XXXX 1781368395915, Thread 40096: XXXX 1781368395915, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396013 XXXX 1781368396013, Thread 40096: XXXX 1781368396013, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396016 XXXX 1781368396016, Thread 40096: XXXX 1781368396016, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396113 XXXX 1781368396113, Thread 40096: XXXX 1781368396113, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396116 XXXX 1781368396116, Thread 40096: XXXX 1781368396116, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396214 XXXX 1781368396214, Thread 40096: XXXX 1781368396214, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396217 XXXX 1781368396217, Thread 40096: XXXX 1781368396217, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396315 XXXX 1781368396315, Thread 40096: XXXX 1781368396315, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396318 XXXX 1781368396318, Thread 40096: XXXX 1781368396318, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396416 XXXX 1781368396416, Thread 40096: XXXX 1781368396416, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396419 XXXX 1781368396419, Thread 40096: XXXX 1781368396419, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396516 XXXX 1781368396516, Thread 40096: XXXX 1781368396516, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396519 XXXX 1781368396519, Thread 40096: XXXX 1781368396519, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396616 XXXX 1781368396616, Thread 40096: XXXX 1781368396616, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396619 XXXX 1781368396619, Thread 40096: XXXX 1781368396619, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396716 XXXX 1781368396716, Thread 40096: XXXX 1781368396716, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396719 XXXX 1781368396719, Thread 40096: XXXX 1781368396719, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396816 XXXX 1781368396816, Thread 40096: XXXX 1781368396816, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396819 XXXX 1781368396819, Thread 40096: XXXX 1781368396819, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368396916 XXXX 1781368396916, Thread 40096: XXXX 1781368396916, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368396917 XXXX 1781368396917, Thread 40096: XXXX 1781368396917, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397017 XXXX 1781368397017, Thread 40096: XXXX 1781368397017, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397019 XXXX 1781368397019, Thread 40096: XXXX 1781368397019, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397118 XXXX 1781368397118, Thread 40096: XXXX 1781368397118, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397121 XXXX 1781368397121, Thread 40096: XXXX 1781368397121, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397219 XXXX 1781368397219, Thread 40096: XXXX 1781368397219, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397222 XXXX 1781368397222, Thread 40096: XXXX 1781368397222, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397320 XXXX 1781368397320, Thread 40096: XXXX 1781368397320, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397323 XXXX 1781368397323, Thread 40096: XXXX 1781368397323, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397421 XXXX 1781368397421, Thread 40096: XXXX 1781368397421, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397424 XXXX 1781368397424, Thread 40096: XXXX 1781368397424, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397522 XXXX 1781368397522, Thread 40096: XXXX 1781368397522, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397524 XXXX 1781368397524, Thread 40096: XXXX 1781368397524, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397622 XXXX 1781368397622, Thread 40096: XXXX 1781368397622, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397624 XXXX 1781368397624, Thread 40096: XXXX 1781368397624, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397722 XXXX 1781368397722, Thread 40096: XXXX 1781368397722, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397724 XXXX 1781368397724, Thread 40096: XXXX 1781368397724, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397822 XXXX 1781368397822, Thread 40096: XXXX 1781368397822, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397825 XXXX 1781368397824, Thread 40096: XXXX 1781368397824, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368397922 XXXX 1781368397922, Thread 40096: XXXX 1781368397922, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368397925 XXXX 1781368397925, Thread 40096: XXXX 1781368397924, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398022 XXXX 1781368398022, Thread 40096: XXXX 1781368398022, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398024 XXXX 1781368398024, Thread 40096: XXXX 1781368398024, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398122 XXXX 1781368398122, Thread 40096: XXXX 1781368398122, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398125 XXXX 1781368398125, Thread 40096: XXXX 1781368398125, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398223 XXXX 1781368398223, Thread 40096: XXXX 1781368398223, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398225 XXXX 1781368398225, Thread 40096: XXXX 1781368398225, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398324 XXXX 1781368398324, Thread 40096: XXXX 1781368398324, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398326 XXXX 1781368398326, Thread 40096: XXXX 1781368398326, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398425 XXXX 1781368398425, Thread 40096: XXXX 1781368398425, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398427 XXXX 1781368398427, Thread 40096: XXXX 1781368398427, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398525 XXXX 1781368398525, Thread 40096: XXXX 1781368398525, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398527 XXXX 1781368398527, Thread 40096: XXXX 1781368398527, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398625 XXXX 1781368398625, Thread 40096: XXXX 1781368398625, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398627 XXXX 1781368398627, Thread 40096: XXXX 1781368398627, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398725 XXXX 1781368398725, Thread 40096: XXXX 1781368398725, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398728 XXXX 1781368398727, Thread 40096: XXXX 1781368398727, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398825 XXXX 1781368398825, Thread 40096: XXXX 1781368398825, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398827 XXXX 1781368398827, Thread 40096: XXXX 1781368398827, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368398925 XXXX 1781368398925, Thread 40096: XXXX 1781368398925, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368398927 XXXX 1781368398927, Thread 40096: XXXX 1781368398927, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399025 XXXX 1781368399025, Thread 40096: XXXX 1781368399025, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399027 XXXX 1781368399027, Thread 40096: XXXX 1781368399027, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399126 XXXX 1781368399126, Thread 40096: XXXX 1781368399126, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399129 XXXX 1781368399129, Thread 40096: XXXX 1781368399128, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399226 XXXX 1781368399226, Thread 40096: XXXX 1781368399226, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399229 XXXX 1781368399229, Thread 40096: XXXX 1781368399229, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399326 XXXX 1781368399326, Thread 40096: XXXX 1781368399326, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399329 XXXX 1781368399329, Thread 40096: XXXX 1781368399328, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399426 XXXX 1781368399426, Thread 40096: XXXX 1781368399426, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399428 XXXX 1781368399428, Thread 40096: XXXX 1781368399428, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399526 XXXX 1781368399526, Thread 40096: XXXX 1781368399526, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399528 XXXX 1781368399528, Thread 40096: XXXX 1781368399528, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399626 XXXX 1781368399626, Thread 40096: XXXX 1781368399626, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399628 XXXX 1781368399628, Thread 40096: XXXX 1781368399628, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399726 XXXX 1781368399726, Thread 40096: XXXX 1781368399726, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399729 XXXX 1781368399729, Thread 40096: XXXX 1781368399729, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399827 XXXX 1781368399827, Thread 40096: XXXX 1781368399827, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399828 XXXX 1781368399828, Thread 40096: XXXX 1781368399828, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368399927 XXXX 1781368399927, Thread 40096: XXXX 1781368399927, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368399929 XXXX 1781368399929, Thread 40096: XXXX 1781368399929, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400028 XXXX 1781368400028, Thread 40096: XXXX 1781368400028, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400030 XXXX 1781368400030, Thread 40096: XXXX 1781368400030, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400129 XXXX 1781368400129, Thread 40096: XXXX 1781368400129, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400130 XXXX 1781368400130, Thread 40096: XXXX 1781368400130, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400230 XXXX 1781368400230, Thread 40096: XXXX 1781368400230, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400231 XXXX 1781368400231, Thread 40096: XXXX 1781368400231, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400332 XXXX 1781368400332, Thread 40096: XXXX 1781368400332, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400334 XXXX 1781368400334, Thread 40096: XXXX 1781368400334, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400434 XXXX 1781368400434, Thread 40096: XXXX 1781368400434, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400435 XXXX 1781368400435, Thread 40096: XXXX 1781368400435, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400535 XXXX 1781368400535, Thread 40096: XXXX 1781368400535, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400536 XXXX 1781368400536, Thread 40096: XXXX 1781368400536, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400635 XXXX 1781368400635, Thread 40096: XXXX 1781368400635, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400637 XXXX 1781368400637, Thread 40096: XXXX 1781368400637, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400736 XXXX 1781368400736, Thread 40096: XXXX 1781368400736, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400739 XXXX 1781368400739, Thread 40096: XXXX 1781368400739, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400836 XXXX 1781368400836, Thread 40096: XXXX 1781368400836, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400838 XXXX 1781368400838, Thread 40096: XXXX 1781368400838, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368400936 XXXX 1781368400936, Thread 40096: XXXX 1781368400936, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368400938 XXXX 1781368400938, Thread 40096: XXXX 1781368400938, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401037 XXXX 1781368401037, Thread 40096: XXXX 1781368401037, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401039 XXXX 1781368401039, Thread 40096: XXXX 1781368401039, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401138 XXXX 1781368401138, Thread 40096: XXXX 1781368401138, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401140 XXXX 1781368401140, Thread 40096: XXXX 1781368401140, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401239 XXXX 1781368401239, Thread 40096: XXXX 1781368401239, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401242 XXXX 1781368401242, Thread 40096: XXXX 1781368401242, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401339 XXXX 1781368401339, Thread 40096: XXXX 1781368401339, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401342 XXXX 1781368401342, Thread 40096: XXXX 1781368401342, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401439 XXXX 1781368401439, Thread 40096: XXXX 1781368401439, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401442 XXXX 1781368401442, Thread 40096: XXXX 1781368401442, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401541 XXXX 1781368401541, Thread 40096: XXXX 1781368401541, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401543 XXXX 1781368401543, Thread 40096: XXXX 1781368401543, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401642 XXXX 1781368401642, Thread 40096: XXXX 1781368401642, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401644 XXXX 1781368401644, Thread 40096: XXXX 1781368401644, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401742 XXXX 1781368401742, Thread 40096: XXXX 1781368401742, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401744 XXXX 1781368401744, Thread 40096: XXXX 1781368401744, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401843 XXXX 1781368401843, Thread 40096: XXXX 1781368401843, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401845 XXXX 1781368401845, Thread 40096: XXXX 1781368401845, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368401944 XXXX 1781368401944, Thread 40096: XXXX 1781368401944, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368401945 XXXX 1781368401945, Thread 40096: XXXX 1781368401945, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402045 XXXX 1781368402045, Thread 40096: XXXX 1781368402045, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402048 XXXX 1781368402048, Thread 40096: XXXX 1781368402048, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402145 XXXX 1781368402145, Thread 40096: XXXX 1781368402145, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402148 XXXX 1781368402148, Thread 40096: XXXX 1781368402148, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402245 XXXX 1781368402245, Thread 40096: XXXX 1781368402245, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402247 XXXX 1781368402247, Thread 40096: XXXX 1781368402247, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402345 XXXX 1781368402345, Thread 40096: XXXX 1781368402345, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402348 XXXX 1781368402348, Thread 40096: XXXX 1781368402348, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402445 XXXX 1781368402445, Thread 40096: XXXX 1781368402445, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402448 XXXX 1781368402448, Thread 40096: XXXX 1781368402448, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402545 XXXX 1781368402545, Thread 40096: XXXX 1781368402545, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402547 XXXX 1781368402547, Thread 40096: XXXX 1781368402547, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402645 XXXX 1781368402645, Thread 40096: XXXX 1781368402645, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402647 XXXX 1781368402647, Thread 40096: XXXX 1781368402647, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402746 XXXX 1781368402746, Thread 40096: XXXX 1781368402746, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402748 XXXX 1781368402748, Thread 40096: XXXX 1781368402748, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402847 XXXX 1781368402847, Thread 40096: XXXX 1781368402847, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402849 XXXX 1781368402849, Thread 40096: XXXX 1781368402849, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368402948 XXXX 1781368402948, Thread 40096: XXXX 1781368402948, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368402950 XXXX 1781368402950, Thread 40096: XXXX 1781368402950, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403049 XXXX 1781368403049, Thread 40096: XXXX 1781368403049, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403052 XXXX 1781368403052, Thread 40096: XXXX 1781368403052, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403149 XXXX 1781368403149, Thread 40096: XXXX 1781368403149, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403151 XXXX 1781368403151, Thread 40096: XXXX 1781368403151, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403250 XXXX 1781368403250, Thread 40096: XXXX 1781368403250, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403252 XXXX 1781368403252, Thread 40096: XXXX 1781368403252, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403350 XXXX 1781368403350, Thread 40096: XXXX 1781368403350, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403352 XXXX 1781368403352, Thread 40096: XXXX 1781368403352, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403451 XXXX 1781368403451, Thread 40096: XXXX 1781368403451, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403453 XXXX 1781368403453, Thread 40096: XXXX 1781368403453, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403552 XXXX 1781368403552, Thread 40096: XXXX 1781368403552, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403554 XXXX 1781368403554, Thread 40096: XXXX 1781368403554, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403652 XXXX 1781368403652, Thread 40096: XXXX 1781368403652, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403654 XXXX 1781368403654, Thread 40096: XXXX 1781368403654, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403753 XXXX 1781368403753, Thread 40096: XXXX 1781368403753, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403755 XXXX 1781368403755, Thread 40096: XXXX 1781368403755, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403853 XXXX 1781368403853, Thread 40096: XXXX 1781368403853, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403855 XXXX 1781368403855, Thread 40096: XXXX 1781368403855, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368403954 XXXX 1781368403954, Thread 40096: XXXX 1781368403954, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368403956 XXXX 1781368403956, Thread 40096: XXXX 1781368403956, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404054 XXXX 1781368404054, Thread 40096: XXXX 1781368404054, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404057 XXXX 1781368404057, Thread 40096: XXXX 1781368404057, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404154 XXXX 1781368404154, Thread 40096: XXXX 1781368404154, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404157 XXXX 1781368404157, Thread 40096: XXXX 1781368404157, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404255 XXXX 1781368404255, Thread 40096: XXXX 1781368404255, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404258 XXXX 1781368404258, Thread 40096: XXXX 1781368404258, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404355 XXXX 1781368404355, Thread 40096: XXXX 1781368404355, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404357 XXXX 1781368404357, Thread 40096: XXXX 1781368404357, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404456 XXXX 1781368404456, Thread 40096: XXXX 1781368404456, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404458 XXXX 1781368404458, Thread 40096: XXXX 1781368404458, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404557 XXXX 1781368404557, Thread 40096: XXXX 1781368404557, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404560 XXXX 1781368404560, Thread 40096: XXXX 1781368404560, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404658 XXXX 1781368404658, Thread 40096: XXXX 1781368404658, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404661 XXXX 1781368404661, Thread 40096: XXXX 1781368404661, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404758 XXXX 1781368404758, Thread 40096: XXXX 1781368404758, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404760 XXXX 1781368404760, Thread 40096: XXXX 1781368404760, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404859 XXXX 1781368404859, Thread 40096: XXXX 1781368404859, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404862 XXXX 1781368404862, Thread 40096: XXXX 1781368404862, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368404960 XXXX 1781368404960, Thread 40096: XXXX 1781368404960, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368404963 XXXX 1781368404963, Thread 40096: XXXX 1781368404963, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405060 XXXX 1781368405060, Thread 40096: XXXX 1781368405060, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405063 XXXX 1781368405063, Thread 40096: XXXX 1781368405063, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405160 XXXX 1781368405160, Thread 40096: XXXX 1781368405160, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405163 XXXX 1781368405163, Thread 40096: XXXX 1781368405163, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405260 XXXX 1781368405260, Thread 40096: XXXX 1781368405260, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405263 XXXX 1781368405263, Thread 40096: XXXX 1781368405263, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405360 XXXX 1781368405360, Thread 40096: XXXX 1781368405360, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405363 XXXX 1781368405363, Thread 40096: XXXX 1781368405363, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405460 XXXX 1781368405460, Thread 40096: XXXX 1781368405460, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405463 XXXX 1781368405463, Thread 40096: XXXX 1781368405463, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405560 XXXX 1781368405560, Thread 40096: XXXX 1781368405560, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405563 XXXX 1781368405563, Thread 40096: XXXX 1781368405563, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405660 XXXX 1781368405660, Thread 40096: XXXX 1781368405660, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405663 XXXX 1781368405663, Thread 40096: XXXX 1781368405663, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405761 XXXX 1781368405761, Thread 40096: XXXX 1781368405761, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405763 XXXX 1781368405763, Thread 40096: XXXX 1781368405763, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405861 XXXX 1781368405861, Thread 40096: XXXX 1781368405861, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405863 XXXX 1781368405863, Thread 40096: XXXX 1781368405863, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368405962 XXXX 1781368405962, Thread 40096: XXXX 1781368405962, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368405964 XXXX 1781368405964, Thread 40096: XXXX 1781368405964, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406062 XXXX 1781368406062, Thread 40096: XXXX 1781368406062, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406064 XXXX 1781368406064, Thread 40096: XXXX 1781368406064, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406162 XXXX 1781368406162, Thread 40096: XXXX 1781368406162, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406164 XXXX 1781368406164, Thread 40096: XXXX 1781368406164, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406263 XXXX 1781368406263, Thread 40096: XXXX 1781368406263, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406265 XXXX 1781368406265, Thread 40096: XXXX 1781368406265, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406364 XXXX 1781368406364, Thread 40096: XXXX 1781368406364, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406366 XXXX 1781368406366, Thread 40096: XXXX 1781368406366, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406464 XXXX 1781368406464, Thread 40096: XXXX 1781368406464, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406467 XXXX 1781368406467, Thread 40096: XXXX 1781368406467, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406565 XXXX 1781368406565, Thread 40096: XXXX 1781368406565, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406567 XXXX 1781368406567, Thread 40096: XXXX 1781368406567, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406666 XXXX 1781368406666, Thread 40096: XXXX 1781368406666, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406668 XXXX 1781368406668, Thread 40096: XXXX 1781368406668, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406767 XXXX 1781368406767, Thread 40096: XXXX 1781368406767, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406769 XXXX 1781368406769, Thread 40096: XXXX 1781368406769, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406867 XXXX 1781368406867, Thread 40096: XXXX 1781368406867, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406869 XXXX 1781368406869, Thread 40096: XXXX 1781368406869, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368406967 XXXX 1781368406967, Thread 40096: XXXX 1781368406967, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368406969 XXXX 1781368406969, Thread 40096: XXXX 1781368406969, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407068 XXXX 1781368407068, Thread 40096: XXXX 1781368407068, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407070 XXXX 1781368407070, Thread 40096: XXXX 1781368407070, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407169 XXXX 1781368407169, Thread 40096: XXXX 1781368407169, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407171 XXXX 1781368407171, Thread 40096: XXXX 1781368407171, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407270 XXXX 1781368407270, Thread 40096: XXXX 1781368407270, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407272 XXXX 1781368407272, Thread 40096: XXXX 1781368407272, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407371 XXXX 1781368407371, Thread 40096: XXXX 1781368407371, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407373 XXXX 1781368407373, Thread 40096: XXXX 1781368407373, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407472 XXXX 1781368407472, Thread 40096: XXXX 1781368407472, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407474 XXXX 1781368407474, Thread 40096: XXXX 1781368407474, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407572 XXXX 1781368407572, Thread 40096: XXXX 1781368407572, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407574 XXXX 1781368407574, Thread 40096: XXXX 1781368407574, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407673 XXXX 1781368407673, Thread 40096: XXXX 1781368407673, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407675 XXXX 1781368407675, Thread 40096: XXXX 1781368407675, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407773 XXXX 1781368407773, Thread 40096: XXXX 1781368407773, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407775 XXXX 1781368407775, Thread 40096: XXXX 1781368407775, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407874 XXXX 1781368407874, Thread 40096: XXXX 1781368407874, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407876 XXXX 1781368407876, Thread 40096: XXXX 1781368407876, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368407975 XXXX 1781368407975, Thread 40096: XXXX 1781368407975, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368407978 XXXX 1781368407978, Thread 40096: XXXX 1781368407978, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408076 XXXX 1781368408076, Thread 40096: XXXX 1781368408076, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408077 XXXX 1781368408077, Thread 40096: XXXX 1781368408077, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408176 XXXX 1781368408176, Thread 40096: XXXX 1781368408176, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408178 XXXX 1781368408178, Thread 40096: XXXX 1781368408178, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408277 XXXX 1781368408277, Thread 40096: XXXX 1781368408277, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408279 XXXX 1781368408279, Thread 40096: XXXX 1781368408279, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408378 XXXX 1781368408378, Thread 40096: XXXX 1781368408378, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408381 XXXX 1781368408381, Thread 40096: XXXX 1781368408381, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408478 XXXX 1781368408478, Thread 40096: XXXX 1781368408478, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408480 XXXX 1781368408480, Thread 40096: XXXX 1781368408480, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408579 XXXX 1781368408579, Thread 40096: XXXX 1781368408579, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408581 XXXX 1781368408581, Thread 40096: XXXX 1781368408581, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408680 XXXX 1781368408680, Thread 40096: XXXX 1781368408680, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408682 XXXX 1781368408682, Thread 40096: XXXX 1781368408682, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408781 XXXX 1781368408781, Thread 40096: XXXX 1781368408781, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408784 XXXX 1781368408784, Thread 40096: XXXX 1781368408784, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408882 XXXX 1781368408882, Thread 40096: XXXX 1781368408882, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408884 XXXX 1781368408884, Thread 40096: XXXX 1781368408884, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368408982 XXXX 1781368408982, Thread 40096: XXXX 1781368408982, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368408984 XXXX 1781368408984, Thread 40096: XXXX 1781368408984, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409083 XXXX 1781368409083, Thread 40096: XXXX 1781368409083, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409085 XXXX 1781368409085, Thread 40096: XXXX 1781368409085, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409184 XXXX 1781368409184, Thread 40096: XXXX 1781368409184, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409186 XXXX 1781368409186, Thread 40096: XXXX 1781368409186, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409285 XXXX 1781368409285, Thread 40096: XXXX 1781368409285, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409287 XXXX 1781368409287, Thread 40096: XXXX 1781368409287, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409385 XXXX 1781368409385, Thread 40096: XXXX 1781368409385, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409387 XXXX 1781368409387, Thread 40096: XXXX 1781368409387, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409485 XXXX 1781368409485, Thread 40096: XXXX 1781368409485, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409487 XXXX 1781368409487, Thread 40096: XXXX 1781368409487, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409585 XXXX 1781368409585, Thread 40096: XXXX 1781368409585, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409587 XXXX 1781368409587, Thread 40096: XXXX 1781368409587, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409686 XXXX 1781368409686, Thread 40096: XXXX 1781368409686, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409688 XXXX 1781368409688, Thread 40096: XXXX 1781368409688, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409787 XXXX 1781368409787, Thread 40096: XXXX 1781368409787, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409790 XXXX 1781368409790, Thread 40096: XXXX 1781368409790, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409887 XXXX 1781368409887, Thread 40096: XXXX 1781368409887, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409889 XXXX 1781368409889, Thread 40096: XXXX 1781368409889, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368409988 XXXX 1781368409988, Thread 40096: XXXX 1781368409988, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368409990 XXXX 1781368409990, Thread 40096: XXXX 1781368409990, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410089 XXXX 1781368410089, Thread 40096: XXXX 1781368410089, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410091 XXXX 1781368410091, Thread 40096: XXXX 1781368410091, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410189 XXXX 1781368410189, Thread 40096: XXXX 1781368410189, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410191 XXXX 1781368410191, Thread 40096: XXXX 1781368410191, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410290 XXXX 1781368410290, Thread 40096: XXXX 1781368410290, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410292 XXXX 1781368410292, Thread 40096: XXXX 1781368410292, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410392 XXXX 1781368410392, Thread 40096: XXXX 1781368410392, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410395 XXXX 1781368410395, Thread 40096: XXXX 1781368410395, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410493 XXXX 1781368410493, Thread 40096: XXXX 1781368410493, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410496 XXXX 1781368410496, Thread 40096: XXXX 1781368410496, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410594 XXXX 1781368410594, Thread 40096: XXXX 1781368410594, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410596 XXXX 1781368410596, Thread 40096: XXXX 1781368410596, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410694 XXXX 1781368410694, Thread 40096: XXXX 1781368410694, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410696 XXXX 1781368410696, Thread 40096: XXXX 1781368410696, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410795 XXXX 1781368410795, Thread 40096: XXXX 1781368410795, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410797 XXXX 1781368410797, Thread 40096: XXXX 1781368410797, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410896 XXXX 1781368410896, Thread 40096: XXXX 1781368410896, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410898 XXXX 1781368410898, Thread 40096: XXXX 1781368410898, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368410997 XXXX 1781368410997, Thread 40096: XXXX 1781368410997, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368410999 XXXX 1781368410999, Thread 40096: XXXX 1781368410999, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368411098 XXXX 1781368411098, Thread 40096: XXXX 1781368411098, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368411100 XXXX 1781368411100, Thread 40096: XXXX 1781368411100, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368411199 XXXX 1781368411199, Thread 40096: XXXX 1781368411199, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368411201 XXXX 1781368411201, Thread 40096: XXXX 1781368411201, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368411300 XXXX 1781368411300, Thread 40096: XXXX 1781368411300, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368411302 XXXX 1781368411302, Thread 40096: XXXX 1781368411302, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368411401 XXXX 1781368411401, Thread 40096: XXXX 1781368411401, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368411403 XXXX 1781368411403, Thread 40096: XXXX 1781368411403, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368412679 XXXX 1781368412679, Thread 40096: XXXX 1781368412679, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368412684 XXXX 1781368412684, Thread 40096: XXXX 1781368412684, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368412781 XXXX 1781368412781, Thread 40096: XXXX 1781368412781, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368412783 XXXX 1781368412783, Thread 40096: XXXX 1781368412783, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368412881 XXXX 1781368412881, Thread 40096: XXXX 1781368412881, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368412883 XXXX 1781368412883, Thread 40096: XXXX 1781368412883, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368412981 XXXX 1781368412981, Thread 40096: XXXX 1781368412981, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368412983 XXXX 1781368412983, Thread 40096: XXXX 1781368412983, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413082 XXXX 1781368413082, Thread 40096: XXXX 1781368413082, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413084 XXXX 1781368413084, Thread 40096: XXXX 1781368413084, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413183 XXXX 1781368413183, Thread 40096: XXXX 1781368413183, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413186 XXXX 1781368413186, Thread 40096: XXXX 1781368413186, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413284 XXXX 1781368413284, Thread 40096: XXXX 1781368413284, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413286 XXXX 1781368413286, Thread 40096: XXXX 1781368413286, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413385 XXXX 1781368413385, Thread 40096: XXXX 1781368413385, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413387 XXXX 1781368413387, Thread 40096: XXXX 1781368413387, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413486 XXXX 1781368413486, Thread 40096: XXXX 1781368413486, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413488 XXXX 1781368413488, Thread 40096: XXXX 1781368413488, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413586 XXXX 1781368413586, Thread 40096: XXXX 1781368413586, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413588 XXXX 1781368413588, Thread 40096: XXXX 1781368413588, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413687 XXXX 1781368413687, Thread 40096: XXXX 1781368413687, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413689 XXXX 1781368413689, Thread 40096: XXXX 1781368413689, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413787 XXXX 1781368413787, Thread 40096: XXXX 1781368413787, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413789 XXXX 1781368413789, Thread 40096: XXXX 1781368413789, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413887 XXXX 1781368413887, Thread 40096: XXXX 1781368413887, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413889 XXXX 1781368413889, Thread 40096: XXXX 1781368413889, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368413987 XXXX 1781368413987, Thread 40096: XXXX 1781368413987, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368413989 XXXX 1781368413989, Thread 40096: XXXX 1781368413989, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414087 XXXX 1781368414087, Thread 40096: XXXX 1781368414087, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414089 XXXX 1781368414089, Thread 40096: XXXX 1781368414089, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414188 XXXX 1781368414188, Thread 40096: XXXX 1781368414188, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414190 XXXX 1781368414190, Thread 40096: XXXX 1781368414190, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414289 XXXX 1781368414289, Thread 40096: XXXX 1781368414289, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414291 XXXX 1781368414291, Thread 40096: XXXX 1781368414291, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414389 XXXX 1781368414389, Thread 40096: XXXX 1781368414389, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414391 XXXX 1781368414391, Thread 40096: XXXX 1781368414391, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414490 XXXX 1781368414490, Thread 40096: XXXX 1781368414490, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414492 XXXX 1781368414492, Thread 40096: XXXX 1781368414492, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414591 XXXX 1781368414591, Thread 40096: XXXX 1781368414591, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414593 XXXX 1781368414593, Thread 40096: XXXX 1781368414593, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414692 XXXX 1781368414692, Thread 40096: XXXX 1781368414692, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414695 XXXX 1781368414695, Thread 40096: XXXX 1781368414695, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414792 XXXX 1781368414792, Thread 40096: XXXX 1781368414792, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414794 XXXX 1781368414794, Thread 40096: XXXX 1781368414794, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414893 XXXX 1781368414893, Thread 40096: XXXX 1781368414893, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414895 XXXX 1781368414895, Thread 40096: XXXX 1781368414895, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368414993 XXXX 1781368414993, Thread 40096: XXXX 1781368414993, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368414995 XXXX 1781368414995, Thread 40096: XXXX 1781368414995, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415093 XXXX 1781368415093, Thread 40096: XXXX 1781368415093, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415095 XXXX 1781368415095, Thread 40096: XXXX 1781368415095, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415193 XXXX 1781368415193, Thread 40096: XXXX 1781368415193, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415195 XXXX 1781368415195, Thread 40096: XXXX 1781368415195, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415294 XXXX 1781368415294, Thread 40096: XXXX 1781368415294, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415297 XXXX 1781368415297, Thread 40096: XXXX 1781368415297, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415395 XXXX 1781368415395, Thread 40096: XXXX 1781368415395, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415397 XXXX 1781368415397, Thread 40096: XXXX 1781368415397, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415496 XXXX 1781368415496, Thread 40096: XXXX 1781368415496, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415498 XXXX 1781368415498, Thread 40096: XXXX 1781368415498, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415597 XXXX 1781368415597, Thread 40096: XXXX 1781368415597, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415599 XXXX 1781368415599, Thread 40096: XXXX 1781368415599, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415698 XXXX 1781368415698, Thread 40096: XXXX 1781368415698, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415700 XXXX 1781368415700, Thread 40096: XXXX 1781368415700, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415799 XXXX 1781368415799, Thread 40096: XXXX 1781368415799, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415801 XXXX 1781368415801, Thread 40096: XXXX 1781368415801, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415899 XXXX 1781368415899, Thread 40096: XXXX 1781368415899, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368415901 XXXX 1781368415901, Thread 40096: XXXX 1781368415901, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368415999 XXXX 1781368415999, Thread 40096: XXXX 1781368415999, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416001 XXXX 1781368416001, Thread 40096: XXXX 1781368416001, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416100 XXXX 1781368416100, Thread 40096: XXXX 1781368416100, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416102 XXXX 1781368416102, Thread 40096: XXXX 1781368416102, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416201 XXXX 1781368416201, Thread 40096: XXXX 1781368416201, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416203 XXXX 1781368416203, Thread 40096: XXXX 1781368416203, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416301 XXXX 1781368416301, Thread 40096: XXXX 1781368416301, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416303 XXXX 1781368416303, Thread 40096: XXXX 1781368416303, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416402 XXXX 1781368416402, Thread 40096: XXXX 1781368416402, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416404 XXXX 1781368416404, Thread 40096: XXXX 1781368416404, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416503 XXXX 1781368416503, Thread 40096: XXXX 1781368416503, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416505 XXXX 1781368416505, Thread 40096: XXXX 1781368416505, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416604 XXXX 1781368416604, Thread 40096: XXXX 1781368416604, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416606 XXXX 1781368416606, Thread 40096: XXXX 1781368416606, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416705 XXXX 1781368416705, Thread 40096: XXXX 1781368416705, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416707 XXXX 1781368416707, Thread 40096: XXXX 1781368416707, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416805 XXXX 1781368416805, Thread 40096: XXXX 1781368416805, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416807 XXXX 1781368416807, Thread 40096: XXXX 1781368416807, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368416906 XXXX 1781368416906, Thread 40096: XXXX 1781368416906, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368416908 XXXX 1781368416908, Thread 40096: XXXX 1781368416908, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417006 XXXX 1781368417006, Thread 40096: XXXX 1781368417006, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417008 XXXX 1781368417008, Thread 40096: XXXX 1781368417008, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417107 XXXX 1781368417107, Thread 40096: XXXX 1781368417107, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417109 XXXX 1781368417109, Thread 40096: XXXX 1781368417109, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417208 XXXX 1781368417208, Thread 40096: XXXX 1781368417208, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417210 XXXX 1781368417210, Thread 40096: XXXX 1781368417210, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417308 XXXX 1781368417308, Thread 40096: XXXX 1781368417308, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417310 XXXX 1781368417310, Thread 40096: XXXX 1781368417310, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417409 XXXX 1781368417409, Thread 40096: XXXX 1781368417409, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417411 XXXX 1781368417411, Thread 40096: XXXX 1781368417411, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417509 XXXX 1781368417509, Thread 40096: XXXX 1781368417509, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417512 XXXX 1781368417512, Thread 40096: XXXX 1781368417512, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417609 XXXX 1781368417609, Thread 40096: XXXX 1781368417609, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417611 XXXX 1781368417611, Thread 40096: XXXX 1781368417611, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417709 XXXX 1781368417709, Thread 40096: XXXX 1781368417709, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417711 XXXX 1781368417711, Thread 40096: XXXX 1781368417711, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417810 XXXX 1781368417810, Thread 40096: XXXX 1781368417810, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417812 XXXX 1781368417812, Thread 40096: XXXX 1781368417812, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368417911 XXXX 1781368417911, Thread 40096: XXXX 1781368417911, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368417913 XXXX 1781368417913, Thread 40096: XXXX 1781368417913, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418012 XXXX 1781368418012, Thread 40096: XXXX 1781368418012, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418014 XXXX 1781368418014, Thread 40096: XXXX 1781368418014, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418113 XXXX 1781368418113, Thread 40096: XXXX 1781368418113, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418115 XXXX 1781368418115, Thread 40096: XXXX 1781368418115, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418213 XXXX 1781368418213, Thread 40096: XXXX 1781368418213, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418215 XXXX 1781368418215, Thread 40096: XXXX 1781368418215, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418313 XXXX 1781368418313, Thread 40096: XXXX 1781368418313, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418315 XXXX 1781368418315, Thread 40096: XXXX 1781368418315, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418413 XXXX 1781368418413, Thread 40096: XXXX 1781368418413, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418415 XXXX 1781368418415, Thread 40096: XXXX 1781368418415, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418514 XXXX 1781368418514, Thread 40096: XXXX 1781368418514, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418516 XXXX 1781368418516, Thread 40096: XXXX 1781368418516, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418615 XXXX 1781368418615, Thread 40096: XXXX 1781368418615, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418618 XXXX 1781368418618, Thread 40096: XXXX 1781368418618, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418716 XXXX 1781368418716, Thread 40096: XXXX 1781368418716, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418718 XXXX 1781368418718, Thread 40096: XXXX 1781368418718, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418816 XXXX 1781368418816, Thread 40096: XXXX 1781368418816, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418818 XXXX 1781368418818, Thread 40096: XXXX 1781368418818, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368418917 XXXX 1781368418917, Thread 40096: XXXX 1781368418917, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368418919 XXXX 1781368418919, Thread 40096: XXXX 1781368418919, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419018 XXXX 1781368419018, Thread 40096: XXXX 1781368419018, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419020 XXXX 1781368419020, Thread 40096: XXXX 1781368419020, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419118 XXXX 1781368419118, Thread 40096: XXXX 1781368419118, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419120 XXXX 1781368419120, Thread 40096: XXXX 1781368419120, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419219 XXXX 1781368419219, Thread 40096: XXXX 1781368419219, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419221 XXXX 1781368419221, Thread 40096: XXXX 1781368419221, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419320 XXXX 1781368419320, Thread 40096: XXXX 1781368419320, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419322 XXXX 1781368419322, Thread 40096: XXXX 1781368419322, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419421 XXXX 1781368419421, Thread 40096: XXXX 1781368419421, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419423 XXXX 1781368419423, Thread 40096: XXXX 1781368419423, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419521 XXXX 1781368419521, Thread 40096: XXXX 1781368419521, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419523 XXXX 1781368419523, Thread 40096: XXXX 1781368419523, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419621 XXXX 1781368419621, Thread 40096: XXXX 1781368419621, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419623 XXXX 1781368419623, Thread 40096: XXXX 1781368419623, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368419907 XXXX 1781368419907, Thread 40096: XXXX 1781368419907, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368419909 XXXX 1781368419909, Thread 40096: XXXX 1781368419909, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420008 XXXX 1781368420008, Thread 40096: XXXX 1781368420008, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420010 XXXX 1781368420010, Thread 40096: XXXX 1781368420010, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420108 XXXX 1781368420108, Thread 40096: XXXX 1781368420108, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420110 XXXX 1781368420110, Thread 40096: XXXX 1781368420110, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420208 XXXX 1781368420208, Thread 40096: XXXX 1781368420208, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420210 XXXX 1781368420210, Thread 40096: XXXX 1781368420210, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420309 XXXX 1781368420309, Thread 40096: XXXX 1781368420309, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420311 XXXX 1781368420311, Thread 40096: XXXX 1781368420311, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420410 XXXX 1781368420410, Thread 40096: XXXX 1781368420410, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420412 XXXX 1781368420412, Thread 40096: XXXX 1781368420412, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420510 XXXX 1781368420510, Thread 40096: XXXX 1781368420510, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420512 XXXX 1781368420512, Thread 40096: XXXX 1781368420512, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420611 XXXX 1781368420611, Thread 40096: XXXX 1781368420611, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420613 XXXX 1781368420613, Thread 40096: XXXX 1781368420613, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420879 XXXX 1781368420879, Thread 40096: XXXX 1781368420879, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420882 XXXX 1781368420882, Thread 40096: XXXX 1781368420882, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368420980 XXXX 1781368420980, Thread 40096: XXXX 1781368420980, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368420982 XXXX 1781368420982, Thread 40096: XXXX 1781368420982, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421081 XXXX 1781368421081, Thread 40096: XXXX 1781368421081, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421083 XXXX 1781368421083, Thread 40096: XXXX 1781368421083, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421181 XXXX 1781368421181, Thread 40096: XXXX 1781368421181, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421183 XXXX 1781368421183, Thread 40096: XXXX 1781368421183, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421281 XXXX 1781368421281, Thread 40096: XXXX 1781368421281, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421283 XXXX 1781368421283, Thread 40096: XXXX 1781368421283, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421382 XXXX 1781368421382, Thread 40096: XXXX 1781368421382, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421384 XXXX 1781368421384, Thread 40096: XXXX 1781368421384, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421483 XXXX 1781368421483, Thread 40096: XXXX 1781368421483, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421485 XXXX 1781368421485, Thread 40096: XXXX 1781368421485, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421583 XXXX 1781368421583, Thread 40096: XXXX 1781368421583, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421586 XXXX 1781368421586, Thread 40096: XXXX 1781368421586, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421683 XXXX 1781368421683, Thread 40096: XXXX 1781368421683, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421685 XXXX 1781368421685, Thread 40096: XXXX 1781368421685, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368421784 XXXX 1781368421784, Thread 40096: XXXX 1781368421784, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368421786 XXXX 1781368421786, Thread 40096: XXXX 1781368421786, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422209 XXXX 1781368422209, Thread 40096: XXXX 1781368422209, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422212 XXXX 1781368422212, Thread 40096: XXXX 1781368422212, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422310 XXXX 1781368422310, Thread 40096: XXXX 1781368422310, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422313 XXXX 1781368422313, Thread 40096: XXXX 1781368422313, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422410 XXXX 1781368422410, Thread 40096: XXXX 1781368422410, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422412 XXXX 1781368422412, Thread 40096: XXXX 1781368422412, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422510 XXXX 1781368422510, Thread 40096: XXXX 1781368422510, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422512 XXXX 1781368422512, Thread 40096: XXXX 1781368422512, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422610 XXXX 1781368422610, Thread 40096: XXXX 1781368422610, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422612 XXXX 1781368422612, Thread 40096: XXXX 1781368422612, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422711 XXXX 1781368422711, Thread 40096: XXXX 1781368422711, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422714 XXXX 1781368422714, Thread 40096: XXXX 1781368422714, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422811 XXXX 1781368422811, Thread 40096: XXXX 1781368422811, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422813 XXXX 1781368422813, Thread 40096: XXXX 1781368422813, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368422911 XXXX 1781368422911, Thread 40096: XXXX 1781368422911, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368422913 XXXX 1781368422913, Thread 40096: XXXX 1781368422913, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423013 XXXX 1781368423013, Thread 40096: XXXX 1781368423013, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423015 XXXX 1781368423015, Thread 40096: XXXX 1781368423015, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423114 XXXX 1781368423114, Thread 40096: XXXX 1781368423114, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423116 XXXX 1781368423116, Thread 40096: XXXX 1781368423116, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423215 XXXX 1781368423215, Thread 40096: XXXX 1781368423215, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423217 XXXX 1781368423217, Thread 40096: XXXX 1781368423217, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423315 XXXX 1781368423315, Thread 40096: XXXX 1781368423315, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423317 XXXX 1781368423317, Thread 40096: XXXX 1781368423317, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423416 XXXX 1781368423416, Thread 40096: XXXX 1781368423416, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423418 XXXX 1781368423418, Thread 40096: XXXX 1781368423418, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423517 XXXX 1781368423517, Thread 40096: XXXX 1781368423517, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423519 XXXX 1781368423519, Thread 40096: XXXX 1781368423519, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423618 XXXX 1781368423618, Thread 40096: XXXX 1781368423618, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423620 XXXX 1781368423620, Thread 40096: XXXX 1781368423620, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423718 XXXX 1781368423718, Thread 40096: XXXX 1781368423718, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423720 XXXX 1781368423720, Thread 40096: XXXX 1781368423720, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423818 XXXX 1781368423818, Thread 40096: XXXX 1781368423818, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423820 XXXX 1781368423820, Thread 40096: XXXX 1781368423820, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368423918 XXXX 1781368423918, Thread 40096: XXXX 1781368423918, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368423920 XXXX 1781368423920, Thread 40096: XXXX 1781368423920, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424018 XXXX 1781368424018, Thread 40096: XXXX 1781368424018, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424020 XXXX 1781368424020, Thread 40096: XXXX 1781368424020, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424118 XXXX 1781368424118, Thread 40096: XXXX 1781368424118, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424120 XXXX 1781368424120, Thread 40096: XXXX 1781368424120, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424370 XXXX 1781368424370, Thread 40096: XXXX 1781368424370, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424372 XXXX 1781368424372, Thread 40096: XXXX 1781368424372, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424471 XXXX 1781368424471, Thread 40096: XXXX 1781368424471, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424473 XXXX 1781368424473, Thread 40096: XXXX 1781368424473, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424572 XXXX 1781368424572, Thread 40096: XXXX 1781368424572, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424574 XXXX 1781368424574, Thread 40096: XXXX 1781368424574, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424672 XXXX 1781368424672, Thread 40096: XXXX 1781368424672, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424674 XXXX 1781368424674, Thread 40096: XXXX 1781368424674, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424772 XXXX 1781368424772, Thread 40096: XXXX 1781368424772, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424774 XXXX 1781368424774, Thread 40096: XXXX 1781368424774, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368424872 XXXX 1781368424872, Thread 40096: XXXX 1781368424872, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368424874 XXXX 1781368424874, Thread 40096: XXXX 1781368424874, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425100 XXXX 1781368425100, Thread 40096: XXXX 1781368425100, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425102 XXXX 1781368425102, Thread 40096: XXXX 1781368425102, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425200 XXXX 1781368425200, Thread 40096: XXXX 1781368425200, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425202 XXXX 1781368425202, Thread 40096: XXXX 1781368425202, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425301 XXXX 1781368425301, Thread 40096: XXXX 1781368425301, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425303 XXXX 1781368425303, Thread 40096: XXXX 1781368425303, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425402 XXXX 1781368425402, Thread 40096: XXXX 1781368425402, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425404 XXXX 1781368425404, Thread 40096: XXXX 1781368425404, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425502 XXXX 1781368425502, Thread 40096: XXXX 1781368425502, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425504 XXXX 1781368425504, Thread 40096: XXXX 1781368425504, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425602 XXXX 1781368425602, Thread 40096: XXXX 1781368425602, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425604 XXXX 1781368425604, Thread 40096: XXXX 1781368425604, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425702 XXXX 1781368425702, Thread 40096: XXXX 1781368425702, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425704 XXXX 1781368425704, Thread 40096: XXXX 1781368425704, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425802 XXXX 1781368425802, Thread 40096: XXXX 1781368425802, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425804 XXXX 1781368425804, Thread 40096: XXXX 1781368425804, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368425902 XXXX 1781368425902, Thread 40096: XXXX 1781368425902, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368425904 XXXX 1781368425904, Thread 40096: XXXX 1781368425904, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426003 XXXX 1781368426003, Thread 40096: XXXX 1781368426003, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426005 XXXX 1781368426005, Thread 40096: XXXX 1781368426005, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426104 XXXX 1781368426104, Thread 40096: XXXX 1781368426104, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426106 XXXX 1781368426106, Thread 40096: XXXX 1781368426106, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426204 XXXX 1781368426204, Thread 40096: XXXX 1781368426204, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426206 XXXX 1781368426206, Thread 40096: XXXX 1781368426206, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426305 XXXX 1781368426305, Thread 40096: XXXX 1781368426305, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426307 XXXX 1781368426307, Thread 40096: XXXX 1781368426307, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426405 XXXX 1781368426405, Thread 40096: XXXX 1781368426405, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426407 XXXX 1781368426407, Thread 40096: XXXX 1781368426407, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426506 XXXX 1781368426506, Thread 40096: XXXX 1781368426506, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426508 XXXX 1781368426508, Thread 40096: XXXX 1781368426508, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426606 XXXX 1781368426606, Thread 40096: XXXX 1781368426606, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426608 XXXX 1781368426608, Thread 40096: XXXX 1781368426608, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426706 XXXX 1781368426706, Thread 40096: XXXX 1781368426706, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426708 XXXX 1781368426708, Thread 40096: XXXX 1781368426708, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426806 XXXX 1781368426806, Thread 40096: XXXX 1781368426806, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426808 XXXX 1781368426808, Thread 40096: XXXX 1781368426808, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368426907 XXXX 1781368426907, Thread 40096: XXXX 1781368426907, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368426909 XXXX 1781368426909, Thread 40096: XXXX 1781368426909, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427007 XXXX 1781368427007, Thread 40096: XXXX 1781368427007, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427009 XXXX 1781368427009, Thread 40096: XXXX 1781368427009, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427107 XXXX 1781368427107, Thread 40096: XXXX 1781368427107, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427109 XXXX 1781368427109, Thread 40096: XXXX 1781368427109, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427207 XXXX 1781368427207, Thread 40096: XXXX 1781368427207, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427209 XXXX 1781368427209, Thread 40096: XXXX 1781368427209, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427308 XXXX 1781368427308, Thread 40096: XXXX 1781368427308, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427310 XXXX 1781368427310, Thread 40096: XXXX 1781368427310, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427409 XXXX 1781368427409, Thread 40096: XXXX 1781368427409, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427411 XXXX 1781368427411, Thread 40096: XXXX 1781368427411, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427509 XXXX 1781368427509, Thread 40096: XXXX 1781368427509, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427511 XXXX 1781368427511, Thread 40096: XXXX 1781368427511, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427610 XXXX 1781368427610, Thread 40096: XXXX 1781368427610, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427612 XXXX 1781368427612, Thread 40096: XXXX 1781368427612, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427710 XXXX 1781368427710, Thread 40096: XXXX 1781368427710, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427712 XXXX 1781368427712, Thread 40096: XXXX 1781368427712, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427810 XXXX 1781368427810, Thread 40096: XXXX 1781368427810, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427812 XXXX 1781368427812, Thread 40096: XXXX 1781368427812, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368427910 XXXX 1781368427910, Thread 40096: XXXX 1781368427910, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368427912 XXXX 1781368427912, Thread 40096: XXXX 1781368427912, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368428010 XXXX 1781368428010, Thread 40096: XXXX 1781368428010, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368428012 XXXX 1781368428012, Thread 40096: XXXX 1781368428012, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368428110 XXXX 1781368428110, Thread 40096: XXXX 1781368428110, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368428112 XXXX 1781368428112, Thread 40096: XXXX 1781368428112, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368429145 XXXX 1781368429145, Thread 40096: XXXX 1781368429145, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368430062 XXXX 1781368430062, Thread 40096: XXXX 1781368430062, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368431069 XXXX 1781368431069, Thread 40096: XXXX 1781368431069, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368431976 XXXX 1781368431976, Thread 40096: XXXX 1781368431976, Exiting Thread 40096: Commands::runScriptBasic  
+40096 1781368432897 XXXX 1781368432897, Thread 40096: XXXX 1781368432897, Entering Thread 40096: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+40096 1781368432899 XXXX 1781368432899, Thread 40096: XXXX 1781368432899, Exiting Thread 40096: Commands::runScriptBasic  
+
+40096 1781368432916 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512H Pre:HaltTarget
+40096 1781368432916 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512H Payload
+40096 1781368432916 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512H null
+40096 1781368432916 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512H Payload End
+40096 1781368432916 XXXX 1781368432916, Thread 40096: XXXX 1781368432916, Entering Thread 40096: Commands::runScriptBasic, script name = Halt, timeOut = -1 ms  
+40096 1781368442916 XXXX 1781368442916, Thread 40096: ToolCommUsb::read, com.Received returned -1 
+40096 1781368442916 XXXX 1781368442916, Thread 40096: transfer: exception after writeHeaderAndGetResult null 
+40096 1781368442916 XXXX 1781368442916, Thread 40096: XXXX 1781368442916, Entering Thread 40096: ToolCommUsb::recoverFromProtocolError, type = NO_SCRIPT  
+40096 1781368442916 XXXX 1781368442916, Thread 40096: Send Abort Script Engine Command 
+40096 1781368442916 XXXX 1781368442916, Thread 40096: XXXX 1781368442916, Entering Thread 40096: ToolCommUsb::killScriptEngine  
+40096 1781368442917 XXXX 1781368442917, Thread 40096: XXXX 1781368442917, Exiting Thread 40096: ToolCommUsb::killScriptEngine  
+40096 1781368442917 XXXX 1781368442917, Thread 40096: Successfully Sent Abort Script EngineCommand 
+40096 1781368442917 XXXX 1781368442917, Thread 40096: Exiting recoverFromProtocolError 
+40096 1781368442917 XXXX 1781368442917, Thread 40096: XXXX 1781368442917, Exiting Thread 40096: ToolCommUsb::recoverFromProtocolError,  
+40096 1781368442917 XXXX 1781368442917, Thread 40096: transfer: after recoverFromProtocolError 

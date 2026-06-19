@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root text="&#34;Fonction APP_Tasks&#34;,&#34;Projet: 2407 Commande Ouverture Frigo RFID&#34;,&#34;Description: &#34;&#34;Main du code&#34;&#34;&#34;,&#34;&#34;,&#34;Entrée:&#34;,&#34;void&#34;,&#34;&#34;,&#34;Sortie:&#34;,&#34;Void&#34;,&#34;&#34;,&#34;Structure:&#34;,&#34;Appelle de la structure TAG_INFO avec Tag_Info&#34;,&#34;&#34;,&#34;Counter 1 byte, primitif&#34;,&#34;&#34;,&#34;&#34;,&#34;Diego Savary&#34;,&#34;14.06.2026&#34;" comment="&#34;&#34;" color="ffffff" type="program" style="nice">
+	<children>
+		<case text="&#34;appData.state&#34;,&#34;APP_STATE_INIT&#34;,&#34;APP_STATE_WAIT&#34;,&#34;APP_STATE_SERVICE_TASKS&#34;,&#34;sinon&#34;" comment="" color="ffff80">
+			<qCase>
+				<call text="&#34;lcd_init&#34;" comment="" color="c0c0c0"></call>
+				<call text="&#34;lcd_bl_on&#34;" comment="" color="c0c0c0"></call>
+				<call text="&#34;Imprimer sur le LCD ligne 1: &#34;,&#34;2407 Commande&#34;" comment="" color="80ffff"></call>
+				<call text="&#34;Imprimer sur le LCD ligne 2: &#34;,&#34;Ouverture Frigo RFID&#34;" comment="" color="80ffff"></call>
+				<call text="&#34;Imprimer sur le LCDligne 3: &#34;,&#34;Diego Alec Savary&#34;" comment="" color="80ffff"></call>
+				<call text="&#34;BSP_InitADC10&#34;" comment="" color="c0c0c0"></call>
+				<call text="&#34;CHU_Initialize&#34;" comment="" color="c0c0c0"></call>
+				<call text="&#34;DRV_TMR0_Start&#34;" comment="" color="c0c0c0"></call>
+				<instruction text="&#34;Changement d'etat à APP_STATE_WAIT&#34;" comment="" color="ff8000" rotated="0"></instruction>
+			</qCase>
+			<qCase>
+				<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+			</qCase>
+			<qCase>
+				<call text="&#34;DRV_TMR0_Start&#34;" comment="" color="c0c0c0"></call>
+				<alternative text="&#34;(Tag_Info.New_UID est egale à faux)&#34;" comment="" color="80ff80">
+					<qTrue>
+						<call text="&#34;Imprimer sur le LCD ligne 4: &#34;,&#34;L'UID du tag RFID&#34;" comment="" color="80ffff"></call>
+						<alternative text="&#34;(le compteur est egale à 6)&#34;" comment="" color="80ff80">
+							<qTrue>
+								<instruction text="&#34;remise à 0 de compteur&#34;" comment="" color="ff8000" rotated="0"></instruction>
+								<call text="&#34;eteindre la LED Read Batterie&#34;" comment="&#34;&#34;" color="ff8080"></call>
+							</qTrue>
+							<qFalse>
+								<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+							</qFalse>
+						</alternative>
+					</qTrue>
+					<qFalse>
+						<call text="&#34;Imprimer sur le LCD ligne 4: &#34;,&#34;No UID&#34;" comment="" color="80ffff"></call>
+						<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+					</qFalse>
+				</alternative>
+				<instruction text="&#34;Changement d'etat à APP_STATE_WAIT&#34;" comment="" color="ff8000" rotated="0"></instruction>
+				<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+			</qCase>
+			<qCase>
+				<instruction text="" comment="" color="ffffff" rotated="0"></instruction>
+			</qCase>
+		</case>
+	</children>
+</root>
